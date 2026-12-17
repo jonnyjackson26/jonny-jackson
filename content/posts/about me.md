@@ -16,7 +16,7 @@ cover:
   relative: true
   hiddenInSingle: true
 ---
-[Email](mailto:jrsjackson26@gmail.com)  
+[Email](mailto:me@jonny-jackson.com)  
 [GitHub](https://github.com/jonnyjackson26)  
 [Youtube](https://www.youtube.com/channel/UCUPGPAKijHmEutSMKr6cnwg)  
 [LinkedIn](https://www.linkedin.com/in/jonny-jackson/)    

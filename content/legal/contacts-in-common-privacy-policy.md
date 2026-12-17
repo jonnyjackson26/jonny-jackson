@@ -7,7 +7,7 @@ summary: "Privacy Policy for the Contacts in Common App"
 ---
 
 **Effective Date:** September 11, 2025  
-**Contact:** jrsjackson26@gmail.com
+**Contact:** me@jonny-jackson.com
 
 At **Contacts in Common**, your privacy is our top priority. This Privacy Policy explains how we handle your data when you use our app.
 

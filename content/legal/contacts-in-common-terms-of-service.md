@@ -7,7 +7,7 @@ summary: "Terms of Service for the Contacts in Common App"
 ---
 
 **Effective Date:** September 11, 2025  
-**Contact:** jrsjackson26@gmail.com
+**Contact:** me@jonny-jackson.com
 
 Welcome to **Contacts in Common**. By using this app, you agree to the following terms:
 

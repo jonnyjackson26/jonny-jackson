@@ -7,7 +7,7 @@ summary: "Privacy Policy for the US Counties App"
 ---
 
 **Effective Date:** May 4, 2026  
-**Contact:** jrsjackson26@gmail.com  
+**Contact:** me@jonny-jackson.com  
 
 *Last updated: May 4, 2026*
 
@@ -212,4 +212,4 @@ You are advised to review this Privacy Policy periodically for any changes. Chan
 
 If you have any questions about this Privacy Policy, You can contact us:
 
-* By email: jrsjackson26@gmail.com
+* By email: me@jonny-jackson.com
