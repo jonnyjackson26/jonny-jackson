@@ -44,7 +44,7 @@ theme = 'PaperMod'
 
   [[params.socialIcons]]
     name = "email"
-    url = "mailto:jrsjackson26@gmail.com"
+    url = "mailto:me@jonny-jackson.com"
 
   [[params.socialIcons]]
     name = "github"

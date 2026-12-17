@@ -33,7 +33,7 @@ cover:
 # Privacy Policy for Contacts in Common
 
 **Effective Date:** September 11, 2025  
-**Contact:** jrsjackson26@gmail.com
+**Contact:** me@jonny-jackson.com
 
 At **Contacts in Common**, your privacy is our top priority. This Privacy Policy explains how we handle your data when you use our app.
 
@@ -74,7 +74,7 @@ We may update this Privacy Policy to reflect improvements in our app or changes 
 # Terms of Service for Contacts in Common
 
 **Effective Date:** September 11, 2025  
-**Contact:** jrsjackson26@gmail.com
+**Contact:** me@jonny-jackson.com
 
 Welcome to **Contacts in Common**. By using this app, you agree to the following terms:
 

@@ -64,4 +64,4 @@ These Terms shall be governed by the laws of the State of Utah, United States, w
 
 If you have any questions about these Terms, you can contact us at:
 
-* **Email**: jrsjackson26@gmail.com
+* **Email**: me@jonny-jackson.com
